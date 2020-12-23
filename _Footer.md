@@ -1,1 +1,1 @@
-テスト
+/Users/konnokaito/オリジナルアプリ/asakatu-5757/asakatu-5757.wiki/images/ASAKATU.gif
