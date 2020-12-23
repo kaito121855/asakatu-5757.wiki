@@ -1,1 +1,1 @@
-/Users/konnokaito/オリジナルアプリ/asakatu-5757/asakatu-5757.wiki/images/ASAKATU.gif
+![](https://gyazo.com/e96ecd65578bd768a9f9a73fd3a9a19a)
